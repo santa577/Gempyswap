@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: radial-gradient(circle at top, #0a0a0a, #000);
+  color: #00ffcc;
+  margin: 0;
+  text-align: center;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0, 255, 204, 0.05);
+  border-bottom: 1px solid #00ffcc55;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero {
+  padding: 60px 20px;
+  animation: fadeIn 2s ease;
+  background: linear-gradient(180deg, #0d0d0d 0%, #000 100%);
+}
+
+.btn {
+  background: #00ffcc;
+  color: #0d0d0d;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  transform: scale(1.05);
+  background: #00ccaa;
+}
+.buy-btn {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.price-section, .stake-section, .wallet-section, .tokenomics-section, .roadmap-section {
+  background: rgba(255, 255, 255, 0.03);
+  margin: 40px auto;
+  padding: 40px;
+  width: 85%;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00ffcc33;
+}
+
+.tokenomics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.token-box {
+  background: rgba(0, 255, 204, 0.08);
+  border: 1px solid #00ffcc44;
+  padding: 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.token-box:hover {
+  transform: translateY(-5px);
+  background: rgba(0, 255, 204, 0.15);
+}
+
+.roadmap {
+  display: grid;
+  gap: 20px;
+}
+.phase {
+  border-left: 3px solid #00ffcc;
+  padding-left: 20px;
+  text-align: left;
+  animation: fadeUp 1.2s ease;
+}
+.phase ul {
+  list-style: none;
+  padding-left: 10px;
+}
+.phase li {
+  margin: 6px 0;
+  opacity: 0.9;
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}

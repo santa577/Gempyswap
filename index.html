@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrumpySwap V4 | DeFi Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.svg" alt="GrumpyCat Logo" height="45">
+      <h1>GrumpySwap</h1>
+    </div>
+    <button id="connectWallet" class="btn">Connect Wallet</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h2>😾 Welcome to GrumpySwap DeFi</h2>
+    <p>The fun yet powerful DeFi project on BNB Smart Chain</p>
+    <a href="https://pancakeswap.finance/swap?outputCurrency=0xabdfcaa7c7a5941e83c504486be8dd7adb834444" target="_blank" class="btn buy-btn">Buy on PancakeSwap</a>
+  </header>
+
+  <!-- Price Section -->
+  <section class="price-section">
+    <h3>💰 Live Price</h3>
+    <div id="price" class="price">Loading...</div>
+    <canvas id="priceChart"></canvas>
+  </section>
+
+  <!-- Wallet Dashboard -->
+  <section class="wallet-section">
+    <h3>👛 Wallet Dashboard</h3>
+    <p id="walletAddress">Not connected</p>
+    <p>Balance: <span id="walletBalance">0</span> $GRUMPY</p>
+    <p>Estimated Rewards: <span id="walletRewards">0</span> $GRUMPY</p>
+    <button onclick="claimReward()" class="btn">Claim Reward</button>
+  </section>
+
+  <!-- Staking Simulator -->
+  <section class="stake-section">
+    <h3>😼 Staking Simulator</h3>
+    <input id="stakeAmount" type="number" placeholder="Enter $GRUMPY amount" />
+    <button id="stakeButton" class="btn">Stake Now</button>
+    <div id="stakeResult"></div>
+  </section>
+
+  <!-- Tokenomics -->
+  <section class="tokenomics-section">
+    <h3>📊 Tokenomics</h3>
+    <div class="tokenomics-grid">
+      <div class="token-box">
+        <h4>Total Supply</h4>
+        <p>1,000,000,000 $GRUMPY</p>
+      </div>
+      <div class="token-box">
+        <h4>Liquidity Pool</h4>
+        <p>50%</p>
+      </div>
+      <div class="token-box">
+        <h4>Marketing & Dev</h4>
+        <p>15%</p>
+      </div>
+      <div class="token-box">
+        <h4>Staking Rewards</h4>
+        <p>20%</p>
+      </div>
+      <div class="token-box">
+        <h4>Community & Airdrops</h4>
+        <p>15%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section class="roadmap-section">
+    <h3>🗺️ Roadmap</h3>
+    <div class="roadmap">
+      <div class="phase">
+        <h4>Phase 1 - Launch 🚀</h4>
+        <ul>
+          <li>Website Launch</li>
+          <li>Token Deployment on BNB Chain</li>
+          <li>DEX Listing (PancakeSwap)</li>
+        </ul>
+      </div>
+      <div class="phase">
+        <h4>Phase 2 - Growth 🌱</h4>
+        <ul>
+          <li>Community Expansion</li>
+          <li>Marketing Campaign</li>
+          <li>Staking & Reward Program</li>
+        </ul>
+      </div>
+      <div class="phase">
+        <h4>Phase 3 - DeFi Ecosystem 🌌</h4>
+        <ul>
+          <li>GrumpySwap dApp</li>
+          <li>NFT Collection Launch</li>
+          <li>Cross-chain Integration</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GrumpySwap | Powered by BNB Smart Chain | $GRUMPY</p>
+  </footer>
+</body>
+</html>
